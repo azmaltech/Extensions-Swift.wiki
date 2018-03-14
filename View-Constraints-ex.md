@@ -1,8 +1,9 @@
 // constraint
  
    just add below two line for constraint from viewController
-//addConstraintsWithFormat("H:|[v0]|", views: productImage)
-//addConstraintsWithFormat("V:|[v0]|", views: productImage)
+
+      //addConstraintsWithFormat("H:|[v0]|", views: productImage)
+        //addConstraintsWithFormat("V:|[v0]|", views: productImage)
 
           extension UIView {
     func addConstraintsWithFormat(_ format: String, views: UIView...) {
