@@ -1,3 +1,5 @@
+// collectionViewBaseCell
+
       class CollectionViewBaseCell: UICollectionViewCell {
     
     override init(frame: CGRect) {
@@ -17,6 +19,7 @@
      }
 
 
+// tableViewBaseCell
 
         class TableViewBaseCell: UITableViewCell {
     
